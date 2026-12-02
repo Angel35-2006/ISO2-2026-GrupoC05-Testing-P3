@@ -5,6 +5,8 @@
 * **Paso 2 (Diseño de casos de prueba):** Pareja 1 - [Oscar y Carla]
 * **Paso 3 (Implementación de pruebas JUnit):** Pareja 2 - [Pablo Menchen y Pablo Santillana]
 
+Enunciado: [T2_ESP_2026-27v1.1.pdf](docs/T2_ESP_2026-27v1.1.pdf) (problema 3, apartado ET.02.04).
+
 El código está en la rama `develop`. Las pruebas del Paso 3 deben hacerse en una rama `hotfix`, como pide el enunciado.
 
 ## Estructura
