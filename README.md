@@ -26,7 +26,7 @@ El dominio y el servicio no dependen de la interfaz de usuario (las dependencias
 
 ```
 mvn package
-java -jar target/ISO2-2026-GrupoC05-Testing-P3-1.0.0-SNAPSHOT.jar
+java -jar target/ISO2-2026-GrupoC05-Testing-P3-1.0.0.jar
 ```
 
 Informes (Paso 3): `mvn test` genera el informe de Surefire en `target/surefire-reports` y el de JaCoCo en `target/site/jacoco/index.html`.
